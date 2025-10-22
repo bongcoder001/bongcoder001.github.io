@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="post">
+  <h1>{{ page.title }}</h1>
+  <p class="meta">
+    {% if page.year %}{{ page.year }}{% endif %}
+    {% if page.venue %} • {{ page.venue }}{% endif %}
+    {% if page.tags %} • tags: {{ page.tags | join:', ' }}{% endif %}
+  </p>
+  {% if page.summary %}<p class="summary">{{ page.summary }}</p>{% endif %}
+  <div class="content">
+    {{ content }}
+  </div>
+  <p class="links">
+    {% if page.pdf %}<a href="{{ page.pdf }}">PDF</a>{% endif %}
+    {% if page.code %} • <a href="{{ page.code }}">Code</a>{% endif %}
+    {% if page.slides %} • <a href="{{ page.slides }}">Slides</a>{% endif %}
+    {% if page.video %} • <a href="{{ page.video }}">Video</a>{% endif %}
+  </p>
+</article>

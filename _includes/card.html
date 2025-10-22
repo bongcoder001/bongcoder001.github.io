@@ -1,0 +1,8 @@
+<div class="card" data-haystack="{{ include.item.title | downcase }} {{ include.item.tags | join:' ' | downcase }} {{ include.item.venue | downcase }}">
+  <h3 style="margin:.2rem 0"><a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></h3>
+  <p style="margin:.2rem 0;opacity:.8">
+    {% if include.item.year %}{{ include.item.year }}{% endif %}{% if include.item.venue %} • {{ include.item.venue }}{% endif %}
+    {% if include.item.tags %} • tags: {{ include.item.tags | join:', ' }}{% endif %}
+  </p>
+  {% if include.item.summary %}<p>{{ include.item.summary }}</p>{% endif %}
+</div>

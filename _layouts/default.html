@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {%- seo -%}
+    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1><a href="{{ '/' | relative_url }}">BongCoder</a></h1>
+        <nav class="nav">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/papers/' | relative_url }}">Papers</a>
+          <a href="{{ '/concepts/' | relative_url }}">Concepts</a>
+          <a href="{{ '/notebooks/' | relative_url }}">Notebooks</a>
+          <a href="{{ '/tags' | relative_url }}">Tags</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; {{ site.time | date: '%Y' }} BongCoder.</p>
+      </div>
+    </footer>
+  </body>
+</html>
